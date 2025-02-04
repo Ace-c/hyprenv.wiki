@@ -12,19 +12,17 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 ### Boot & Login -
 
-GRUB THEMING
-SDDM THEMING
-
+* Grub Theming
+* SDDM Theming
 
 
 ### Window Manager -
 
-Hyprland
-
+* Hyprland
 
 
 ### System UI Components -
 
-Waybar
-Rofi
-Wlogout
+* Waybar
+* Rofi
+* Wlogout
