@@ -8,6 +8,5 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 * [Boot & Login Theming](https://github.com/Ace-c/hypr-dots/wiki/Boot-&-Login-Theming)
 * Window Manager
-* System Utilities and Dependencies
 * System UI Components
 
