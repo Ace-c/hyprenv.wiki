@@ -20,6 +20,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 * Hyprland
 * Hyprshade (Utility)
+* Tools & Dependencies
 
 
 ### Compositor Ecosystem -
