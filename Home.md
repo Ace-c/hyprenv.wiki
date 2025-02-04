@@ -7,8 +7,8 @@ This setup combines Hyprland with a curated selection of tools and framework for
 ## List of tools and framework as an overview : 
 
 * [Boot & Login Theming](https://github.com/Ace-c/hypr-dots/wiki/Boot-&-Login-Theming)
-* Hyprland & Tools
-* System UI Components
+* Window Manager
+* Compositor Ecosystem
 
 ### Boot & Login -
 
@@ -20,8 +20,6 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 * Hyprland
 * Hyprshade
-* Hyprshot
-* Hyprlock
 
 
 ### System UI Components -
@@ -30,4 +28,5 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Rofi
 * Wlogout
 * Swww
-* 
+* Hyprshot
+* Hyprlock
