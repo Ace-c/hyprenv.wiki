@@ -22,7 +22,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Hyprshade
 
 
-### System UI Components -
+### Compositor Ecosystem -
 
 * Waybar
 * Rofi
