@@ -16,10 +16,10 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * SDDM Theming
 
 
-### Hyprland & Tools -
+### Window Manager -
 
 * Hyprland
-* Hyprshade
+* Hyprshade (Utility)
 
 
 ### Compositor Ecosystem -
