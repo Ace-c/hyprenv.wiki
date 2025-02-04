@@ -1,0 +1,13 @@
+
+
+# Theme Structure :
+
+This setup combines Hyprland with a curated selection of tools and framework for system management, theming, and productivity. 
+
+### List of tools and framework as an overview : 
+
+* Boot & Login Theming
+* Window Manager
+* System Utilities and Dependencies
+* System UI Components
+
