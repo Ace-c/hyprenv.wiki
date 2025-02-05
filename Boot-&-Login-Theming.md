@@ -12,16 +12,22 @@
 
 or
 
-`` /usr/share/grub/themes/ ``
+```
+ /usr/share/grub/themes/ 
+```
 
 
 * After placing the theme in the appropriate directory, set it in /etc/default/grub:
 
-``` GRUB_THEME="/boot/grub/themes/my-theme/theme.txt ```
+```
+ GRUB_THEME="/boot/grub/themes/my-theme/theme.txt
+```
 
 * Then, update GRUB:
 
-``` sudo grub-mkconfig -o /boot/grub/grub.cfg ```
+```
+ sudo grub-mkconfig -o /boot/grub/grub.cfg 
+```
 
 
 * Checkout other themes too, Here is my few recommendation
