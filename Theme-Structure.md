@@ -2,7 +2,7 @@
 
 This setup combines Hyprland with a curated selection of tools and framework for system management, theming, and productivity. 
 
-# Tools and Framework overview : 
+# Overview : 
 
 * [Boot & Login Theming](https://github.com/Ace-c/hypr-dots/wiki/Boot-&-Login-Theming)
 * [Window Manager](https://github.com/Ace-c/hypr-dots/wiki/Window-Manager)
