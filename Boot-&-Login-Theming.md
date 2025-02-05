@@ -1,6 +1,8 @@
 # Boot Theming (GRUB) : 
 
-''' Install grub boot loader first '''
+### Installation of themes for GRUB 
+
+* 
 
 
 
