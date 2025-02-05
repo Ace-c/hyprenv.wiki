@@ -19,7 +19,8 @@ or
 ```
 
 
-* Change or add this line in your > /etc/default/grub 
+* Change or add this line in your 
+> /etc/default/grub 
 
 
 ```
