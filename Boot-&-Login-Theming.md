@@ -39,6 +39,10 @@ or
 * [Sekiro](https://github.com/semimqmo/sekiro_grub_theme)
 
 
+# Login Manager (SDDM)
+
+
+
 
 
 
