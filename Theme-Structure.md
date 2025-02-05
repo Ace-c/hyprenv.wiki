@@ -20,7 +20,6 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Hyprland
 * Hyprshade (Utility)
 * Tools & Dependencies
-* Unified GTK/Qt Theming
 
 
 ## Compositor Ecosystem -
@@ -31,7 +30,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Swww
 * Hyprshot
 * Hyprlock
-
+* Unified GTK/Qt Theming
 
 ## Applications
 
