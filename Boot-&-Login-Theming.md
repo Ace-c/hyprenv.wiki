@@ -3,8 +3,9 @@
 ### Installation Process 
 
 
-* GRUB Theme Directory | Themes installed are usually placed in :
+> GRUB Theme Directory 
 
+*Themes installed are usually placed in : 
 
 ``` 
 /boot/grub/themes/
