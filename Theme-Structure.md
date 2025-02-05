@@ -8,7 +8,6 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Window Manager
 * Compositor Ecosystem
 * Applications
-* Scripting
 
 ## Boot & Login -
 
