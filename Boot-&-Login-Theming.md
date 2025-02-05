@@ -43,6 +43,8 @@ or
 ### List of sddm themes
 
 * [Astronaut](https://github.com/Keyitdev/sddm-astronaut-theme)
+* [Corners](https://github.com/aczw/sddm-theme-corners)
+
 
 
 
