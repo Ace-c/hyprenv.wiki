@@ -33,7 +33,7 @@ or
 ```
 
 
-###
+### List of Few Themes that I liked
 
 * [Xenlism](https://github.com/xenlism/Grub-themes)
 * [Sekiro](https://github.com/semimqmo/sekiro_grub_theme)
