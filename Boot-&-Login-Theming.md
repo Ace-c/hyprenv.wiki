@@ -19,7 +19,8 @@ or
 ```
 
 
->  After placing the theme in the appropriate directory, set it in /etc/default/grub:
+* Change or add this line in your ``` /etc/default/grub ```
+
 
 ```
  GRUB_THEME="/boot/grub/themes/my-theme/theme.txt
