@@ -1,0 +1,6 @@
+# Hyprland 
+
+# Dependencies Installation
+
+
+
