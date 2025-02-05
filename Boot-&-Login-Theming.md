@@ -1,17 +1,16 @@
-# Boot Theming (GRUB) : 
+# Bootloader Theming (GRUB) : 
 
 ### Installation Process 
 
 
-GRUB Theme Directory
+* GRUB Theme Directory | Themes installed are usually placed in :
 
-* Themes installed are usually placed in:
 
-``` /boot/grub/themes/ ```
+` /boot/grub/themes/ `
 
 or
 
-``` /usr/share/grub/themes/ ```
+` /usr/share/grub/themes/ `
 
 
 * After placing the theme in the appropriate directory, set it in /etc/default/grub:
