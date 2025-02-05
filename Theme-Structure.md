@@ -31,3 +31,12 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Swww
 * Hyprshot
 * Hyprlock
+
+
+## Applications
+
+* Firefox
+* Obsidian
+* Logseq
+* BetterDiscord
+* Btop
