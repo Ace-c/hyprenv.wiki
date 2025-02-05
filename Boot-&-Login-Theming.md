@@ -45,8 +45,9 @@ or
 # Login Manager (SDDM)
 
 
+## List of sddm themes
 
-
+* [Astronaut](https://github.com/Keyitdev/sddm-astronaut-theme)
 
 
 
