@@ -19,6 +19,8 @@ or
 ```
 
 
+
+
 * After placing the theme in the appropriate directory, set it in /etc/default/grub:
 
 ```
