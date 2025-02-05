@@ -8,7 +8,6 @@
 
 ``` 
 /boot/grub/themes/
-
 ```
 
 or
