@@ -7,7 +7,6 @@
 
 
 ``` 
-sh
 /boot/grub/themes/
 
 ```
