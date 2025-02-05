@@ -6,7 +6,11 @@
 * GRUB Theme Directory | Themes installed are usually placed in :
 
 
-`` /boot/grub/themes/ ``
+``` 
+sh
+/boot/grub/themes/
+
+```
 
 or
 
