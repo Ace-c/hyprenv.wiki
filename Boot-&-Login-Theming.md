@@ -28,6 +28,7 @@ or
 
 * Then, update GRUB
 
+
 ```
  sudo grub-mkconfig -o /boot/grub/grub.cfg 
 ```
@@ -35,7 +36,7 @@ or
 
 
 
-> **Checkout other themes too, Here is my few recommendation**
+> **Here is my few theme recommendation**
 
 * [Xenlism](https://github.com/xenlism/Grub-themes)
 * [Sekiro](https://github.com/semimqmo/sekiro_grub_theme)
