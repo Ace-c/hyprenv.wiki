@@ -7,7 +7,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * [Boot & Login Theming](https://github.com/Ace-c/hyprenv/wiki/Boot-&-Login-Theming)
 * [Window Manager](https://github.com/Ace-c/hyprenv/wiki/Window-Manager)
 * [Compositor Ecosystem](https://github.com/Ace-c/hyprenv/wiki/Compositor-Ecosystem)
-* Applications
+* [Applications](https://github.com/Ace-c/hyprenv/wiki/Applications)
 
 ## Boot & Login -
 
