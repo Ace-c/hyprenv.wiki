@@ -8,15 +8,9 @@
 
 * Themes installed are usually placed in : 
 
-``` 
-/boot/grub/themes/
-```
-
+```/boot/grub/themes/ ```
 or
-
-```
- /usr/share/grub/themes/ 
-```
+``` /usr/share/grub/themes/ ```
 
 
 * Change or add this line in your ``` /etc/default/grub ``` 
@@ -45,7 +39,7 @@ or
 # Login Manager (SDDM)
 
 
-## List of sddm themes
+### List of sddm themes
 
 * [Astronaut](https://github.com/Keyitdev/sddm-astronaut-theme)
 
