@@ -13,7 +13,8 @@ or
 ``` /usr/share/grub/themes/ ```
 
 
-* Change or add this line in your ``` /etc/default/grub ``` 
+
+* Change or add this line in your <u> /etc/default/grub </u> 
 
 
 ```
