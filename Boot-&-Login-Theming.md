@@ -23,20 +23,20 @@ or
 
 
 ```
- GRUB_THEME="/boot/grub/themes/my-theme/theme.txt
+ GRUB_THEME="/boot/grub/themes/my-theme/theme-name.txt
 ```
 
-* Then, update GRUB:
+* Then, update GRUB
 
 ```
  sudo grub-mkconfig -o /boot/grub/grub.cfg 
 ```
 
 
-* Checkout other themes too, Here is my few recommendation
+> **Checkout other themes too, Here is my few recommendation**
 
-  https://github.com/xenlism/Grub-themes
-https://github.com/semimqmo/sekiro_grub_theme
+* [Xenlism](https://github.com/xenlism/Grub-themes)
+* [Sekiro](https://github.com/semimqmo/sekiro_grub_theme)
 
 
 
