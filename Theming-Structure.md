@@ -26,4 +26,32 @@ Welcome to the hypr-dots wiki!
 |   ├──themes/
 |      └──theme.conf
 |      └──common.conf
+├──kitty/
+|  └──themes/
+|  └──kitty.conf
+├──kvantum/
+|  └──themes/
+|  └──kvantum.kvconfig
+├──Logseq-themes/
+|  └──theme files...
+├──Okular-theme/
+|  └──theme files...
+├──qt5ct/
+|  └──colors/
+|  └──qt5ct.conf
+├──qt6ct/
+|  └──colors/
+|  └──qt6ct.conf
+├──rofi/
+|  └──themes/
+|  └──config.rasi
+├──swww/
+|  └──theme-dir/
+├──waybar/
+|  └──colors/
+|  └──config.jsonc
+|  └──style.css
+├──wlogout/
+|  └──colors/
+|  └──style.css
 
