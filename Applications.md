@@ -16,6 +16,8 @@ How does theme changes with system theme -
     Everforest Dark
 
 ***
+### Kitty
+### Btop
 
 ### Discord
 
