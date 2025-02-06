@@ -39,3 +39,4 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Logseq
 * BetterDiscord
 * Btop
+* Visual Studio Code
