@@ -3,15 +3,11 @@
 ### Installation Process 
 
 
-> GRUB Theme Directory 
-
-
 * Themes installed are usually placed in : 
 
 ```/boot/grub/themes/ ```
 or
 ``` /usr/share/grub/themes/ ```
-
 
 
 * Add theme path to this file  <u> /etc/default/grub </u> 
