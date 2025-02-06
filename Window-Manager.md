@@ -12,6 +12,10 @@ Hyprland config file located in ``` $HOME/.config/hypr ```
 
 * All these conig files are imported to main conf file hyprland.conf
 
+* We do have lots of theme, to manage themes we created a **themes** folder which contains theme.conf file
+* In themes folder we do have common.conf file, which contains common conf like cursor, font etc
+* And there is theme.conf file which contains info of current them conf
+
 
 
 
