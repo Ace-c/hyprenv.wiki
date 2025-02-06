@@ -37,7 +37,7 @@ or
 # Login Manager (SDDM)
 
 
-### List of sddm themes
+### Themes that I love it
 ***
 
 * [Astronaut](https://github.com/Keyitdev/sddm-astronaut-theme)
