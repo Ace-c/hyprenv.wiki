@@ -40,3 +40,4 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * BetterDiscord
 * Btop
 * Visual Studio Code
+* Neovim
