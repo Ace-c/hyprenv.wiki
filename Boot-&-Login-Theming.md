@@ -1,7 +1,7 @@
 # Bootloader Theming (GRUB) : 
 
 ### Installation Process 
-
+***
 
 * Themes installed are usually placed in : 
 
@@ -25,6 +25,7 @@ or
 
 
 ### List of Themes that I liked
+***
 
 * [Xenlism](https://github.com/xenlism/Grub-themes)
 * [Sekiro](https://github.com/semimqmo/sekiro_grub_theme)
@@ -37,6 +38,7 @@ or
 
 
 ### List of sddm themes
+***
 
 * [Astronaut](https://github.com/Keyitdev/sddm-astronaut-theme)
 * [Corners](https://github.com/aczw/sddm-theme-corners)
