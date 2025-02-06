@@ -14,7 +14,7 @@ or
 
 
 
-* Change or add this line in your <u> /etc/default/grub </u> 
+* Add theme path to this file  <u> /etc/default/grub </u> 
 
 
 ```
