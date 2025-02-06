@@ -17,7 +17,13 @@ Hyprland config file located in ``` $HOME/.config/hypr ```
 * And there is theme.conf file which contains info of current them conf
 
 
-
-
-
+```plaintext
+/config/
+├── hypr/
+│   └── hyprland.conf
+|   └── keybindings.conf
+|   └── windowrules.conf
+|   ├──themes/
+|      └──theme.conf
+|      └──common.conf
 
