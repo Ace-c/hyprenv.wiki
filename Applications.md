@@ -30,6 +30,7 @@ How does theme changes with system theme -
 
     Download logseq-flow-nord-theme from store
     Thats all you have to do...
+
 ***
 
 ### Obsidian
