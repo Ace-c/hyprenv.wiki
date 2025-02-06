@@ -1,6 +1,6 @@
 ## Just Install Following themes for Given Applications :  
 
-Neovim
+###Neovim
 
 Install [NvChad](https://nvchad.com/) theme
 Visual studio code
@@ -10,19 +10,19 @@ Visual studio code
     Nord
     Everforest Dark
 
-Discord
+###Discord
 
     Install [betterdiscord](https://betterdiscord.app/)
     Place all the theme files in BetterDiscord/themes folder
 
 >**NOTE:** Most of the themes you'll not found there, bcz I made, so you can find in .config dir 
 
-Logseq
+###Logseq
 
     Download logseq-flow-nord-theme from store
     Thats all you have to do...
 
-Obsidian
+###Obsidian
 
     Dracula Gemini
     Obsidian Gruvbox
@@ -30,7 +30,8 @@ Obsidian
     Everforest
 
 NOTE : Make sure your obsidian vault is at following location Documents/Obsidian Vault If not then, make change of location in switcg script, it requires appearance.json file location
-Firefox
+
+###Firefox
 
     Install this [Theme](https://github.com/EliverLara/firefox-nordic-theme)
     Do change the location of firefox (dark.css file) in script (Switchf)
