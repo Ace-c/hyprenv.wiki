@@ -24,13 +24,13 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 ## Compositor Ecosystem -
 
-* Waybar
+* Waybar             
 * Rofi
 * Wlogout
 * Swww
-* Hyprshot
 * Hyprlock
-* Unified GTK/Qt Theming
+* GTK 3/4
+* qt 5/6
 
 ## Applications
 
