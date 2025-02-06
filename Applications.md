@@ -3,7 +3,8 @@
 ### Neovim
 
 Install [NvChad](https://nvchad.com/) theme
-Visual studio code
+
+### Visual studio code
 
     Dracula Clean
     Gruvbox dark medium
