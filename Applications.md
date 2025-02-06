@@ -1,8 +1,12 @@
-## Just Install Following themes for Given Applications :  
+# Just Install Following themes for Given Applications :  
 
-### Neovim
+## Neovim
 
-Install [NvChad](https://nvchad.com/) theme
+Just Install [NvChad](https://nvchad.com/) theme
+
+How does theme changes with system theme -
+
+***
 
 ### Visual studio code
 
@@ -11,6 +15,8 @@ Install [NvChad](https://nvchad.com/) theme
     Nord
     Everforest Dark
 
+***
+
 ### Discord
 
     Install [betterdiscord](https://betterdiscord.app/)
@@ -18,12 +24,16 @@ Install [NvChad](https://nvchad.com/) theme
 
 >**NOTE:** Most of the themes you'll not found there, bcz I made, so you can find in .config dir 
 
+***
+
 ### Logseq
 
     Download logseq-flow-nord-theme from store
     Thats all you have to do...
+***
 
 ### Obsidian
+
 
     Dracula Gemini
     Obsidian Gruvbox
@@ -31,6 +41,8 @@ Install [NvChad](https://nvchad.com/) theme
     Everforest
 
 NOTE : Make sure your obsidian vault is at following location Documents/Obsidian Vault If not then, make change of location in switcg script, it requires appearance.json file location
+
+***
 
 ### Firefox
 
