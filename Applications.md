@@ -34,6 +34,15 @@ NOTE : Make sure your obsidian vault is at following location Documents/Obsidian
 
 ### Firefox
 
-    Install this [Theme](https://github.com/EliverLara/firefox-nordic-theme)
-    Do change the location of firefox (dark.css file) in script (Switchf)
-    Install [Startpage](https://github.com/migueravila/Bento) or Install this [New-Tab Extenstion](https://addons.mozilla.org/en-US/firefox/addon/nighttab/)
+    Install this Theme : 
+[Firefox-Nordic-Theme](https://github.com/EliverLara/firefox-nordic-theme)
+
+    > Do change the location of firefox (dark.css file) in script (Switchf)
+
+    You have choice to Install either startpage or Bento, Altough you have custiomize it on your own,
+    There is thing here, You you want to sync newtab page with system theme, then Install this one : 
+ [New-Tab Extenstion](https://addons.mozilla.org/en-US/firefox/addon/nighttab/)
+
+or If you found Bento is cool then Install here
+ 
+[Startpage](https://github.com/migueravila/Bento)
