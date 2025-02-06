@@ -31,8 +31,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * qt 5/6
 
 
-
-Welcome to the hypr-dots wiki!
+# Theming
 
 ```plaintext
 /config/
