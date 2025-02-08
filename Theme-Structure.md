@@ -26,6 +26,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Rofi
 * Wlogout
 * Swww
+* Dunst
 * Hyprlock
 * GTK 3/4
 * qt 5/6
