@@ -28,6 +28,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 * Swww
 * Dunst
 * Hyprlock
+* cliphist
 * GTK 3/4
 * qt 5/6
 
