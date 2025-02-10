@@ -17,7 +17,6 @@ This setup combines Hyprland with a curated selection of tools and framework for
 ## Window Manager -
 
 * Hyprland
-* Hyprshade (Utility)
 
 
 ## Compositor Ecosystem -
