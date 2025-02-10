@@ -1,2 +1,0 @@
-What is this : 
-So basically this is the collection of tools, utilities, and enhancements that work alongside a Wayland compositor (like waybar, rofi, or swww) to provide a complete and functional desktop environment.
