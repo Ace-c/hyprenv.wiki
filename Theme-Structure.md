@@ -56,7 +56,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 |   └── keybindings.conf
 |   └── windowrules.conf
 |   └── hyprlock.conf
-|   └── theme.ctl
+|   └── hyprshade.toml
 |   ├──themes/
 |      └──theme.conf
 |      └──common.conf
@@ -81,6 +81,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 |  └──config.rasi
 ├──swww/
 |  └──theme-dir/
+|  └──wall.ctl
 ├──waybar/
 |  └──colors/
 |  └──config.jsonc
