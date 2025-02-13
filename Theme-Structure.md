@@ -2,24 +2,13 @@
 
 This setup combines Hyprland with a curated selection of tools and framework for system management, theming, and productivity. 
 
-# Overview : 
 
-* Boot & Login Theming
-* Window Manager
-* Compositor Ecosystem
-
-## Boot & Login -
-
-* Grub Theming
-* SDDM Theming
-
-
-## Window Manager -
+# Window Manager -
 
 * Hyprland
 
 
-## Compositor Ecosystem -
+# Compositor Ecosystem -
 
 * Waybar             
 * Rofi
