@@ -12,9 +12,11 @@ sudo systemctl enable sddm
 ``
 /usr/share/sddm/themes
 ``
-* After then create a file ``theme.conf`` in this location /etc/sddm.conf.d, If not exits then create it by running - 
+* After then create a file ``theme.conf`` in this location /etc/sddm.conf.d, If dir not exits then create it by running - 
 ```
 sudo mkdir -p /etc/sddm.conf.d
+```
+```
 sudo nano /etc/sddm.conf.d/theme.conf
 ```
 * And following contents to **theme.conf**
