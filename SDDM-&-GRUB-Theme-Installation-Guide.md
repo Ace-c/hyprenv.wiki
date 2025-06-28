@@ -24,7 +24,19 @@ sudo nano /etc/sddm.conf.d/theme.conf
 [Theme]
 Current=your-theme-name
 ```
-* That's what all you need to do
+* That's all...
+
+### Mine sddm theme setup :
+
+* Clone the repo -
+```
+https://github.com/aczw/sddm-theme-corners.git
+```
+* Packages required to work this theme -
+```
+pacman -S --needed qt5-graphicaleffects qt5-svg qt5-quickcontrols2
+```
+* Followed by cd/sddm-theme-corners/ and ``corners`` copy this theme to ... rest follow the guide above  
 
 
 
