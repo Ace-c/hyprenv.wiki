@@ -3,12 +3,12 @@
 This setup combines Hyprland with a curated selection of tools and framework for system management, theming, and productivity. 
 
 
-# Window Manager -
+# Compositor -
 
 * Hyprland
 
 
-# Compositor Ecosystem -
+# Ecosystem -
 
 * Waybar             
 * Rofi
@@ -25,8 +25,7 @@ This setup combines Hyprland with a curated selection of tools and framework for
 
 ```plaintext
 /config/
-├──BetterDiscord/
-|  └──/data/stable/themes.json
+
 ├──btop/
 |  └──btop.conf
 ├──cava/
@@ -55,8 +54,6 @@ This setup combines Hyprland with a curated selection of tools and framework for
 ├──kvantum/
 |  └──themes/
 |  └──kvantum.kvconfig
-├──Logseq-themes/
-|  └──theme files...
 ├──Okular-theme/
 |  └──theme files...
 ├──qt5ct/
