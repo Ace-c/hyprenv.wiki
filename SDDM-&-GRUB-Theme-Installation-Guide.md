@@ -24,7 +24,7 @@ sudo nano /etc/sddm.conf.d/theme.conf
 [Theme]
 Current=your-theme-name
 ```
-* That's all you need to do
+* That's what all you need to do
 
 
 
@@ -32,5 +32,24 @@ Current=your-theme-name
 
 # GRUB (Boot Manager) : 
 
-
-
+* Download your whatever themes
+* Check Is ``/boot/grub/themes`` dir present? If not then create it -
+```
+sudo mkdir -p /boot/grub/themes
+```
+* Now, Copy your theme to it -
+```
+sudo cp -r path-to-theme-folder /boot/grub/themes/
+```
+* Edit grub config file to use this theme -
+```
+sudo nano /etc/default/grub
+```
+* Add this line, Give full path of your ``theme.txt`` file
+```
+GRUB_THEME="/boot/grub/themes/your-theme-name/theme.txt"
+```
+* Now, It's time to update grub configuration, just run -
+```
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+```
