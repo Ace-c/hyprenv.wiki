@@ -45,7 +45,7 @@ pacman -S --needed qt5-graphicaleffects qt5-svg qt5-quickcontrols2
 # GRUB (Boot Manager) : 
 
 * Download your whatever themes
-* Check Is ``/boot/grub/themes`` dir present? If not then create it -
+* Check ``/boot/grub/themes`` dir present? If not then create it -
 ```
 sudo mkdir -p /boot/grub/themes
 ```
